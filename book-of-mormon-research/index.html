@@ -3,8 +3,6 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- DRAFT: local only, not linked from the homepage. Built from paper/blog-tests.md. -->
-<meta name="robots" content="noindex">
 <title>Book of Mormon Research: 37 Claims Tested Against 60,000 Pre-1830 Books</title>
 <meta name="description" content="37 Book of Mormon claims — language, sources, chiasmus, stylometry, names, geography, and anachronisms — tested against 60,000 pre-1830 books with open code and data.">
 <meta name="author" content="Dave Taylor">
@@ -107,16 +105,15 @@ svg g.sq:hover text,svg g.sq:focus-visible text{text-decoration:underline;outlin
 
 <div class="kicker"><a class="home" href="../" aria-label="Home"><img src="/assets/icon.svg" alt="" width="28" height="28"></a><a href="../#musings">Musings</a></div>
 <h1>Book of Mormon Research</h1>
-<div class="byline"><a class="viewsw" id="viewsw" href="?eli5">Simple version</a>Dave Taylor &middot; draft</div>
+<div class="byline"><a class="viewsw" id="viewsw" href="?eli5">Simple version</a>Dave Taylor &middot; <time datetime="2026-12-06">6 December 2026</time></div>
 
 <p class="lede">For two hundred years people have argued about the Book of Mormon by pointing at things in it. This phrase is old English. That name is Hebrew. These place names are towns near Palmyra. Each argument is a count, and almost every one stops at the count. Here each one is run again with the comparison it never had.</p>
 
 <p>After <a href="../book-of-mormon/">the authorship study</a>, the library and models were still sitting here: about 60,000 English books printed before 1830, the manuscripts, and language models that have read nothing written after 1830. So I took the arguments people already make, from every side, and tested them. Each row below is one claim. Open it to see what I did and what came out. Every test’s code, data, and full lab log — including failed checks and revisions — is public on <a href="https://github.com/lifehug/book-of-mormon-authorship" target="_blank" rel="noopener">GitHub</a>; click any row’s BOM number to open its issue.</p>
 
 <div class="tiles">
-  <div class="tile"><b>37</b><span>tests run, or running now</span></div>
-  <div class="tile"><b>31</b><span>done: answered, nothing left open</span></div>
-  <div class="tile"><b>0</b><span>not done: something still open (see each test's "What's left")</span></div>
+  <div class="tile"><b>37</b><span>tests run</span></div>
+  <div class="tile"><b>31</b><span>answered</span></div>
   <div class="tile"><b>5</b><span>couldn't be tested: the method failed on cases with a known answer</span></div>
   <div class="tile"><b>1</b><span>partly answered</span></div>
 </div>
@@ -135,7 +132,6 @@ svg g.sq:hover text,svg g.sq:focus-visible text{text-decoration:underline;outlin
     <button class="btn" data-f="rd" aria-pressed="false">Readers' claims</button>
     <button class="btn" data-f="nq" aria-pressed="false">New questions</button>
     <button class="btn" data-f="nt" aria-pressed="false">Couldn't be tested</button>
-    <button class="btn" data-f="nd" aria-pressed="false">Not done</button>
   </div>
   <button class="btn" id="openall" aria-pressed="false">Open all</button>
 </div>
